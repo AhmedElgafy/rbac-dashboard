@@ -4,12 +4,12 @@ import type { Client } from "../../types/client";
 import { clientDS, clientInputs, ClientSchema } from "./data";
 import Input from "../../UIs/input";
 import { Button } from "../../UIs/button";
-import { useAppDispatch, useAppSelector } from "../../store/hooks";
+import { useAppDispatch } from "../../store/hooks";
 import { addClient } from "../../store/clientSlice";
 import { useNavigate } from "react-router";
 
 function ClientById() {
-  const user = useAppSelector((state) => state.authUser.user);
+  
   const dispatch = useAppDispatch();
   const navigator = useNavigate();
   const formik = useFormik<Client>({

@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import  { useEffect } from "react";
 import { useAppDispatch, useAppSelector } from "../../store/hooks";
 import { fetchUsers } from "../../store/userSlice";
 import { login } from "../../store/authUserSlice";

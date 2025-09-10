@@ -1,4 +1,3 @@
-import React from "react";
 import { Button } from "../UIs/button";
 import { useNavigate } from "react-router";
 

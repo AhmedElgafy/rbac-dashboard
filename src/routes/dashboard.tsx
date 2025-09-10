@@ -1,22 +1,12 @@
-import { useEffect } from "react";
-import { useAppDispatch, useAppSelector } from "../store/hooks";
-import { fetchUsers } from "../store/userSlice";
+import {  useAppSelector } from "../store/hooks";
 import StatisticsItem from "../components/statistics/statisticsItem";
 import { Button } from "../UIs/button";
 import { useNavigate } from "react-router";
 
 function Dashboard() {
-  const {
-    error: userError,
-    loading: usersLoading,
-    users,
-  } = useAppSelector((state) => state.user);
+  const { users } = useAppSelector((state) => state.user);
   const user = useAppSelector((state) => state.authUser.user);
-  const {
-    clients,
-    error: clientError,
-    loading: clientLoading,
-  } = useAppSelector((state) => state.clients);
+  const { clients } = useAppSelector((state) => state.clients);
   const navigator = useNavigate();
 
   return (
