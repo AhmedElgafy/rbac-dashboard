@@ -19,7 +19,7 @@ function Table({ children, header }: TableI) {
       </div>
       {/* Body */}
       <div
-        className="grid text-sm  *:px-3 space-y-5 mt-4 *:border-[.5] *"
+        className="grid text-sm  *:px-3 space-y-5 mt-4 "
         style={{ gridTemplateColumns: `repeat(${header.length}, 1fr)` }}
       >
         {children}
